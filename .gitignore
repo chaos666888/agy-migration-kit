@@ -1,0 +1,13 @@
+# Local backup archives (NEVER commit personal backups!)
+backups/
+*.tar.gz
+*.zip
+
+# Secrets & environment files
+.env
+.env.*
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
